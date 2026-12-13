@@ -73,3 +73,35 @@ SociaLoad is distributed as an APK through GitHub Releases.
 ## Updates
 
 New versions are published on the [Releases page](https://github.com/lostxyon/SociaLoad/releases). SociaLoad can also check for updates automatically, so you always have the latest version.
+
+<!-- Usulan tambahan untuk README.md repo lostxyon/SociaLoad — tempel di bagian bawah README saat publikasi. File ini sendiri tidak perlu ikut ter-commit. -->
+
+## Verifikasi unduhan
+
+SHA-256 `sociaload.apk` v6.4:
+
+```
+e47b0cd3cbc497acf43ad60acac885fa572ee3463386405f3621c1a80f012134
+```
+
+Fingerprint SHA-256 sertifikat penandatangan resmi SociaLoad (keputusan pemilik 13 Desember 2026: kunci yang sama diteruskan sebagai release key resmi):
+
+```
+8C:31:46:9B:78:3A:6E:8B:64:61:4E:66:CA:F2:1E:86:BC:55:96:C4:4F:F5:B2:BA:0A:E3:6B:38:30:F5:F1:A9
+```
+
+Berkas checksum: [`checksums/sociaload-v6.4.sha256`](checksums/sociaload-v6.4.sha256)
+
+## Privasi & layanan pihak ketiga
+
+Sebagian platform diproses lewat layanan pihak ketiga (X: FxTwitter/VxTwitter, Instagram: KKInstagram/KKClip, TeraBox: TeraBoxMate) — tautan yang kamu tempel dikirim ke layanan tersebut. Rincian lengkap: [PRIVACY_POLICY.md](PRIVACY_POLICY.md).
+
+## Dokumentasi
+
+- [Changelog](CHANGELOG.md)
+- [Keterbatasan yang diketahui](docs/KNOWN-LIMITATIONS.md)
+- [Matriks uji extractor](docs/MATRIKS-UJI-EXTRACTOR.md) — status uji live vs statis per platform
+- [Daftar kebutuhan uji live](docs/DAFTAR-KEBUTUHAN-UJI-LIVE.md)
+- [Laporan audit v6.4](docs/LAPORAN-AUDIT-v6.4.md)
+- [Rencana remediasi](docs/RENCANA-REMEDIASI.md)
+- [Checklist rilis](docs/CHECKLIST-RILIS.md)
